@@ -7,7 +7,7 @@ $form
     ->field('field-name1')
         //Definitions for field-name1 starts...
         ->required() //ex. sets field-name1 as required
-        ->fill(User::first())//<--- This will be applied to the Form but will keep field-name1 selected
+    ->fill(User::first())//<--- This will be applied to the Form but will keep field-name1 selected
         ->min(2) //ex. sets field-name1 min attribute
         //...
     ->field('field-name2')
@@ -18,7 +18,7 @@ $form
         ->max(100)
     ;
 ```
-**NOTE:** Even if you're in the field definition you can also edit Form settings by calling Form methods like in the example before; only *field* method can change the scope to another field
+**NOTE:** All the Form field are accessible to the field and will be applied directly to the form without the need to close field definition
 
 ## Form settings
 
