@@ -1,4 +1,4 @@
-
+You can customize all the aspects of FormHelper plugin by publishing and editing various components:
 
 ## Configuration
 Publish configuration files with `php artisan vendor:publish --provider="Plokko\FormHelper\FormHelperServiceProvider" --tag=config`
